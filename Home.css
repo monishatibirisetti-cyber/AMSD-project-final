@@ -1,0 +1,79 @@
+.home {
+  padding: 40px;
+  background: #f4f9ff;
+  min-height: 100vh;
+  text-align: center;
+}
+
+.hero h1 {
+  color: #1e90ff;
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #333;
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 30px;
+}
+
+.cta {
+  background-color: #1e90ff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cta:hover {
+  background-color: #005ecb;
+}
+
+.diamond-gallery {
+  margin-top: 60px;
+}
+
+.diamond-container {
+  position: relative;
+  width: 600px;   /* bigger container for spacing */
+  height: 600px;
+  margin: 0 auto;
+}
+
+.diamond {
+  position: absolute;
+  width: 200px;   /* all images same size */
+  height: 200px;  /* square for symmetry */
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+  transform: rotate(45deg); /* tilt all equally */
+}
+
+/* Equal spacing around the diamond */
+.diamond.top {
+  top: 40px; 
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.diamond.right {
+  top: 50%;
+  right: 40px; 
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.diamond.bottom {
+  bottom: 40px; 
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.diamond.left {
+  top: 50%;
+  left: 40px; 
+  transform: translateY(-50%) rotate(45deg);
+}

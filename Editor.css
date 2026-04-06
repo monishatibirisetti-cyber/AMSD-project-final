@@ -1,0 +1,28 @@
+/* Editor.css */
+
+/* General button styling */
+.editor-page button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  background-color: #007BFF; /* 🔹 Bright blue from your image */
+  color: #fff;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover effect */
+.editor-page button:hover {
+  background-color: #0056b3; /* darker shade of the same blue */
+  transform: translateY(-2px); /* subtle lift */
+}
+
+/* Optional: disabled state */
+.editor-page button:disabled {
+  background-color: #cccccc;
+  color: #666;
+  cursor: not-allowed;
+  transform: none;
+}

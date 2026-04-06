@@ -1,0 +1,27 @@
+.saved-portfolios-page {
+  padding: 2rem;
+  text-align: center;
+}
+
+.empty-message {
+  font-size: 1.2rem;
+  color: #555;
+  margin-top: 2rem;
+  font-weight: 500;
+}
+
+.portfolio-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.portfolio-card {
+  width: 240px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  padding: 1rem;
+}

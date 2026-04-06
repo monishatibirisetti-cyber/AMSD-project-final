@@ -1,0 +1,118 @@
+.creative-blue {
+  font-family: "Poppins", sans-serif;
+  color: #222;
+  background: linear-gradient(to bottom, #e6f7f5, #ffffff); /* soft teal gradient */
+  padding: 40px;
+}
+
+.cb-header {
+  text-align: center;
+  background: #14b8a6; /* teal accent */
+  color: #fff;
+  padding: 60px 20px;
+  border-radius: 8px;
+}
+
+.cb-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.cb-tagline {
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+.cb-section {
+  margin: 40px 0;
+}
+
+.cb-section h2 {
+  font-size: 1.4rem;
+  color: #14b8a6; /* teal */
+  margin-bottom: 20px;
+  border-bottom: 2px solid #14b8a6;
+  display: inline-block;
+}
+
+.cb-skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.cb-tag {
+  background: #14b8a6; /* teal pill tags */
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.cb-project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.cb-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+.cb-footer {
+  text-align: center;
+  margin-top: 50px;
+}
+
+.cb-social a {
+  margin: 0 10px;
+  color: #14b8a6; /* teal links */
+  text-decoration: none;
+  font-weight: 500;
+}
+.cb-social a:hover {
+  text-decoration: underline;
+}
+/* Existing styles remain unchanged */
+
+/* ✅ Project image styling */
+.cb-project-image {
+  max-width: 100%;
+  margin-top: 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  transition: transform 0.2s ease;
+}
+.cb-project-image:hover {
+  transform: scale(1.02);
+}
+
+/* ✅ Resume section styling */
+.cb-resume {
+  margin: 40px 0;
+  text-align: center;
+}
+.cb-resume h2 {
+  font-size: 1.4rem;
+  color: #14b8a6;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #14b8a6;
+  display: inline-block;
+}
+.cb-resume-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #14b8a6;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+.cb-resume-link:hover {
+  background-color: #0d9488;
+}

@@ -1,0 +1,131 @@
+.minimal-white {
+  background: linear-gradient(to bottom, #fafafa, #ffffff); /* soft gradient */
+  color: #333;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+  padding: 40px;
+  line-height: 1.7;
+  position: relative;
+}
+
+/* Decorative abstract circle in background */
+.minimal-white::before {
+  content: "";
+  position: absolute;
+  top: -60px;
+  left: -60px;
+  width: 180px;
+  height: 180px;
+  background: radial-gradient(circle, #e0e0e0 0%, transparent 70%);
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.mw-header h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 2.8rem;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.mw-tagline {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+  font-style: italic;
+}
+
+.mw-section {
+  margin: 40px 0;
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+}
+
+.mw-section h2 {
+  text-transform: uppercase;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  color: #3b82f6; /* accent blue */
+  margin-bottom: 20px;
+  border-bottom: 2px solid #3b82f6;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.mw-project h3 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #222;
+}
+
+/* Project cards */
+.mw-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+.mw-card:hover {
+  transform: translateY(-5px);
+}
+
+.mw-footer {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.mw-social a {
+  margin: 0 10px;
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 500;
+}
+.mw-social a:hover {
+  text-decoration: underline;
+}
+/* ✅ Project image styling */
+.mw-project-image {
+  max-width: 100%;
+  margin-top: 12px;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+.mw-project-image:hover {
+  transform: scale(1.02);
+}
+
+/* ✅ Resume section styling */
+.mw-resume {
+  margin: 40px 0;
+  text-align: center;
+}
+.mw-resume h2 {
+  text-transform: uppercase;
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  color: #3b82f6; /* accent blue */
+  margin-bottom: 15px;
+  border-bottom: 2px solid #3b82f6;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+.mw-resume-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #3b82f6;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+.mw-resume-link:hover {
+  background-color: #2563eb;
+}

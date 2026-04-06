@@ -1,0 +1,85 @@
+.form-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.form-container h2 {
+  color: #1e90ff;
+  margin-bottom: 20px;
+}
+
+.form-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+/* ✅ Password field wrapper */
+.password-wrapper {
+  position: relative;
+  margin: 10px 0;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+/* ✅ Eye icon styling */
+.eye-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: #1e90ff;
+  font-size: 1.2rem;
+}
+
+.eye-icon:hover {
+  color: #005ecb;
+}
+
+.eye-icon.active {
+  color: #005ecb;
+}
+
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  background: #1e90ff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.form-container button:hover {
+  background: #005ecb;
+}
+
+/* ✅ Forgot password link */
+.forgot-password {
+  margin-top: 15px;
+  text-align: right;
+}
+
+.forgot-password a {
+  color: #1e90ff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}

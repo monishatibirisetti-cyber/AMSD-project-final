@@ -1,0 +1,94 @@
+.dashboard {
+  padding: 40px;
+  background: #f4f9ff;
+  min-height: 100vh;
+}
+
+/* Header */
+.dashboard h1,
+.dashboard h2,
+.dashboard h3 {
+  color: #1e90ff;
+  margin-bottom: 10px;
+}
+
+.dashboard p {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Account details cards */
+.card-grid {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  flex: 1;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Published templates section */
+.published-templates {
+  margin-top: 40px;
+}
+
+.template-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.template-card {
+  width: 220px;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 15px;
+  transition: transform 0.2s ease;
+}
+
+.template-card:hover {
+  transform: translateY(-5px);
+}
+
+.template-thumb {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.template-card h4 {
+  margin: 8px 0;
+  color: #1e90ff;
+}
+
+.template-card button {
+  margin: 5px;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background: #1e90ff;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.template-card button:hover {
+  background: #0d6efd;
+}
+
+.template-card p {
+  font-size: 0.8rem;
+  color: #555;
+  margin-top: 8px;
+  word-break: break-all;
+}
